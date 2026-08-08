@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SecureLogin - Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dashboard-body">
+
+  <!-- Top bar -->
+  <div class="dashboard-card" style="display:flex; justify-content:space-between; align-items:center;">
+    <span style="font-weight:700; font-size:1.1rem;">SecureLogin</span>
+    <button class="danger" id="logout-btn" style="width:auto; padding:0.45rem 1.1rem; font-size:0.875rem;">Logout</button>
+  </div>
+
+  <!-- User info -->
+  <div class="dashboard-card">
+    <h2>Account Info</h2>
+    <div class="info-row">
+      <span class="info-label">Username</span>
+      <span class="info-value" id="username">—</span>
+    </div>
+    <div class="info-row">
+      <span class="info-label">Email</span>
+      <span class="info-value" id="email">—</span>
+    </div>
+    <div class="info-row">
+      <span class="info-label">Two-Factor Auth</span>
+      <span id="2fa-status">—</span>
+    </div>
+  </div>
+
+  <!-- 2FA section -->
+  <div class="dashboard-card">
+    <h2>Two-Factor Authentication (2FA)</h2>
+    <p style="font-size:0.875rem; color:#6b7280; margin-bottom:1rem;">
+      2FA adds an extra layer of security. When enabled, you'll need your phone to log in.
+    </p>
+
+    <div id="msg" class="msg"></div>
+
+    <div id="enable-section">
+      <button id="enable-btn">Enable 2FA</button>
+    </div>
+
+    <div id="disable-section" style="display:none;">
+      <button class="danger" id="disable-btn">Disable 2FA</button>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

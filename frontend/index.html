@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SecureLogin - Sign In</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="card">
+  <h1>SecureLogin</h1>
+  <p class="subtitle">Sign in to your account</p>
+
+  <div id="msg" class="msg"></div>
+
+  <form id="login-form">
+    <div class="field">
+      <label for="username">Username</label>
+      <input type="text" id="username" placeholder="Enter your username" />
+    </div>
+    <div class="field">
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="Enter your password" />
+    </div>
+    <button type="submit">Sign In</button>
+  </form>
+
+  <div class="footer-link">
+    Don't have an account? <a href="/register">Register here</a>
+  </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SecureLogin - Setup 2FA</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="card">
+  <h1>Setup 2FA</h1>
+  <p class="subtitle">Scan this QR code with Google Authenticator or Authy</p>
+
+  <div id="msg" class="msg"></div>
+
+  <div class="qr-box">
+    <img id="qr-img" src="" alt="QR Code" width="180" />
+  </div>
+
+  <p style="font-size:0.8rem; color:#6b7280; margin-bottom:0.5rem; text-align:center;">
+    Or enter this secret manually:
+  </p>
+  <div class="secret-text" id="secret-text"></div>
+
+  <p style="font-size:0.85rem; margin:1rem 0 0.5rem; color:#374151;">
+    After scanning, enter the 6-digit code from your app:
+  </p>
+
+  <div class="field">
+    <input type="number" id="token" class="otp-input" placeholder="000000" maxlength="6" />
+  </div>
+
+  <button id="confirm-btn">Confirm &amp; Enable 2FA</button>
+  <button class="secondary" onclick="window.location.href='/dashboard'" style="margin-top:0.5rem;">Cancel</button>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
